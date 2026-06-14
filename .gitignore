@@ -1,0 +1,9 @@
+# Heavy interactive Plotly HTML figures (PNG versions kept in figures/)
+figures/*.html
+# Logs & caches
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+app/settings.local.json
